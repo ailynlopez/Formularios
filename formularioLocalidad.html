@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Dirección</title>
+
+    <H1>Formulario de datos de Direccion</H1>
+</head>
+<body>
+
+     <nav class="navbar">
+    <ul>
+        <li><a href="index.html">Inicio</a></li>
+        <li><a href="formulario.html">Formulario Localidad</a></li>
+        <li><a href="formularioe.html">Experiencia</a></li>
+        <li><a href="operacion.html">Operación Suma</a></li>
+    </ul>
+    </nav>
+
+    <div>
+        <label>Calle, número interior y exterior</label>
+        <input type="text" id="txtCalle" />
+        <br/>
+
+        <label>Colonia</label>
+        <input type="text" id="txtColonia" />
+        <br/>
+
+        <label>Código Postal</label>
+        <input type="text" id="txtCP" />
+        <br/>
+
+        <label>Estado</label>
+        <input type="text" id="txtEstado" />
+        <br/><br/>
+
+        <input type="button" value="Obtener Dirección" onclick="obtenerDireccion()" />
+    </div>
+
+    <br>
+    <label><b>Dirección completa:</b></label>
+    <label id="lblDireccion"></label>
+
+    <script>
+        function obtenerDireccion() {
+
+            var calle = document.getElementById("txtCalle").value;
+            var colonia = document.getElementById("txtColonia").value;
+            var cp = document.getElementById("txtCP").value;
+            var estado = document.getElementById("txtEstado").value;
+
+            var direccionCompleta = calle + ", Col. " + colonia + 
+                                    ", CP " + cp + ", " + estado;
+
+            document.getElementById("lblDireccion").textContent = direccionCompleta;
+
+            console.log(direccionCompleta);
+        }
+    </script>
+
+</body>
+</html>

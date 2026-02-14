@@ -1,0 +1,114 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Entrevista</title>
+
+    <H1>Formulario de Experiencia </H1>
+</head>
+<body>
+
+    <nav class="navbar">
+    <ul>
+        <li><a href="index.html">Inicio</a></li>
+        <li><a href="formulario.html">Formulario Localidad</a></li>
+        <li><a href="formularioe.html">Experiencia</a></li>
+        <li><a href="operacion.html">Operación Suma</a></li>
+    </ul>
+    </nav>
+
+    <div>
+        <p>1. ¿Qué lenguajes de programación conoces?</p>
+        <input type="text" id="p1">
+        <br>
+        <label id="r1"></label>
+
+        <p>2. ¿Has trabajado en equipo en algún proyecto?</p>
+        <input type="text" id="p2">
+        <br>
+        <label id="r2"></label>
+
+        <p>3. ¿Cómo te mantienes actualizado con las nuevas tecnologías?</p>
+        <input type="text" id="p3">
+        <br>
+        <label id="r3"></label>
+
+        <p>4. ¿Cómo manejas los errores en tu código?</p>
+        <input type="text" id="p6">
+        <br>
+        <label id="r4"></label>
+
+        <p>5. ¿Cuál es la característica que más valoras en un equipo de trabajo?</p>
+        <input type="text" id="p8">
+        <br>
+        <label id="r5"></label>
+
+        <p>6. ¿Cómo manejas la presión o el estrés en el trabajo?</p>
+        <input type="text" id="p9">
+        <br>
+        <label id="r6"></label>
+
+        <p>7. ¿Qué tipo de problemas te gusta resolver como programador?</p>
+        <input type="text" id="p12">
+        <br>
+        <label id="r7"></label>
+
+        <p>8. Si tienes un plazo ajustado y no estás seguro de poder cumplirlo, ¿qué haces?</p>
+        <input type="text" id="p13">
+        <br>
+        <label id="r8"></label>
+
+        <p>9. ¿Cómo te aseguras de que tu código sea certero?</p>
+        <input type="text" id="p14">
+        <br>
+        <label id="r9"></label>
+
+        <p>10. Describe un proyecto en el que hayas trabajado que haya fallado. ¿Qué aprendiste?</p>
+        <input type="text" id="p15">
+        <br>
+        <label id="r10"></label>
+
+        <p>11. ¿Cómo decides cuándo utilizar una estructura de datos o algoritmo específico?</p>
+        <input type="text" id="p16">
+        <br>
+        <label id="r11"></label>
+
+        <p>12. ¿Cómo pruebas tu código antes de un despliegue?</p>
+        <input type="text" id="p17">
+        <br>
+        <label id="r12"></label>
+
+        <p>13. ¿Tienes experiencia trabajando con alguna metodología ágil como Scrum o Kanban?</p>
+        <input type="text" id="p19">
+        <br>
+        <label id="r13"></label>
+
+        <p>14. ¿Qué habilidades debe tener un programador junior?</p>
+        <input type="text" id="p20">
+        <br>
+        <label id="r14"></label>
+
+        <p>15. ¿Qué se espera de un programador junior?</p>
+        <input type="text" id="p21">
+        <br>
+        <label id="r15"></label>
+
+        <br>
+        <input type="button" value="Mostrar Respuestas" onclick="mostrarRespuestas()">
+    </div>
+
+    <script>
+        function mostrarRespuestas() {
+            let i = 1;
+
+            while (i <= 15) {
+                var respuesta = document.getElementById("p" + i).value;
+                document.getElementById("r" + i).textContent = respuesta;
+                i++;
+            }
+        }
+    </script>
+
+</body>
+</html>

@@ -1,0 +1,56 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Operacion</title>
+    <h1>Operacion Suma</h1>
+</head>
+<body>
+    <body>
+
+    <nav class="navbar">
+    <ul>
+        <li><a href="index.html">Inicio</a></li>
+        <li><a href="formulario.html">Formulario</a></li>
+        <li><a href="formularioe.html">Experiencia</a></li>
+        <li><a href="operacion.html">Operación Suma</a></li>
+    </ul>
+    </nav>
+
+    <div>
+        <label>Número 1</label>
+        <input type="text" id="num1">
+        <br/>
+
+        <label>Número 2</label>
+        <input type="text" id="num2">
+        <br/><br/>
+
+        <input type="button" value="Sumar" onclick="sumar()">
+    </div>
+
+    <br>
+    <label><b>Resultado:</b></label>
+    <label id="lblResultado"></label>
+
+    <script>
+        function sumar() {
+
+            var n1 = document.getElementById("num1").value;
+            var n2 = document.getElementById("num2").value;
+
+            var numero1 = parseFloat(n1);
+            var numero2 = parseFloat(n2);
+
+            var resultado = numero1 + numero2;
+
+            document.getElementById("lblResultado").textContent = resultado;
+
+            console.log(resultado);
+        }
+    </script>
+
+</body>
+</html>
